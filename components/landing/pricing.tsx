@@ -15,6 +15,7 @@ type Plan = {
   annual?: Price;
   cta: string;
   lead?: string;
+  note?: string;
   items: string[];
   featured?: boolean;
 };
@@ -24,19 +25,20 @@ const plans: Plan[] = [
     name: "Free",
     monthly: { price: "€0", unit: "/month", href: `${APP_URL}/onboarding?ref=landing` },
     cta: "Start free",
-    items: ["250K AI tokens a day (about 6 solves), Claude Haiku.", "All problems.", "No career paths, no AI feedback."],
+    items: ["250K AI tokens a day (about 6 solves), Claude Haiku.", "All general problems.", "3 free problems per company.", "No AI feedback."],
   },
   {
     name: "Pro",
     monthly: { price: "€19.99", unit: "/month", alt: "Billed monthly", href: `${APP_URL}/checkout?plan=pro&interval=month&ref=landing` },
     annual: { price: "€219", unit: "/year", alt: "€18.25/month. Save 9%.", href: `${APP_URL}/checkout?plan=pro&interval=year&ref=landing` },
     cta: "Get Pro",
+    note: "New accounts get 2 weeks of Pro free. No card needed.",
     lead:
-      "For engineers who practice every day. You get 1M AI tokens a day with Claude Haiku, which is about 25 solves, so you won't run out mid-bug. Career paths take you from Easy to Get a job for your role, and stages unlock as your fixes get more efficient. After every solve, AI feedback tells you what you did well and how to use fewer prompts next time.",
+      "For engineers who practice every day. You get 1M AI tokens a day with Claude Haiku, which is about 25 solves, so you won't run out mid-bug. All company problems unlock, so you can work through every company track to the end. After every solve, AI feedback tells you what you did well and how to use fewer prompts next time.",
     items: [
       "1M AI tokens a day (about 25 solves), Claude Haiku.",
       "All problems.",
-      "Career paths.",
+      "All company problems.",
       "AI feedback after every solve.",
       "Rank up emails.",
     ],
@@ -47,9 +49,10 @@ const plans: Plan[] = [
     monthly: { price: "€169", unit: "/month", alt: "Billed monthly", href: `${APP_URL}/checkout?plan=max&ref=landing` },
     cta: "Get Max",
     lead:
-      "For engineers who want the strongest AI on the hardest bugs. Choose the model for each problem right in the chat: Claude Opus for the toughest ones, Sonnet for balance, Haiku for speed. One daily budget of 5M tokens covers all three: 2.5M on Opus, 3.75M on Sonnet or 5M on Haiku. Includes everything in Pro: career paths, AI feedback after every solve and every problem.",
+      "For engineers who want the strongest AI on the hardest bugs. Choose the model for each problem right in the chat: Claude Opus for the toughest ones, Sonnet for balance, Haiku for speed. One daily budget of 5M tokens covers all three: 2.5M on Opus, 3.75M on Sonnet or 5M on Haiku. Includes everything in Pro: all company problems, AI feedback after every solve and every problem.",
     items: [
       "One 5M AI token budget a day; pick the model in the chat: Claude Opus 2.5M, Sonnet 3.75M or Haiku 5M.",
+      "All company problems.",
       "Everything in Pro.",
     ],
   },
@@ -100,6 +103,7 @@ export function Pricing() {
                   <span className="text-sm text-muted">{price.unit}</span>
                 </p>
                 {price.alt && <p className="mt-2 text-sm text-muted">{price.alt}</p>}
+                {p.note && <p className="mt-2 text-sm text-action">{p.note}</p>}
                 {p.lead && <p className="mt-3 text-sm leading-relaxed text-text/90">{p.lead}</p>}
 
                 <ul className="mb-8 mt-6 space-y-2.5 border-t border-border pt-6">

@@ -4,12 +4,13 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { OperatorLine } from "@/components/landing/operator-line";
 import { APP_URL } from "@/lib/site";
+import { COMPANY_DISCLAIMER } from "@/components/landing/company-tracks";
 
 // Internal paths use next/link (keeps basePath); app links are plain <a>.
 const links = [
   { label: "How it works", href: "/#how-it-works" },
   { label: "Pricing", href: `${APP_URL}/pricing?ref=landing` },
-  { label: "Login", href: `${APP_URL}?ref=landing` },
+  { label: "Login", href: `${APP_URL}/login?ref=landing` },
   { label: "Affiliates", href: "/affiliates" }, // ponytail: placeholder, page doesn't exist yet
   { label: "Privacy", href: "/privacy" },
   { label: "Terms", href: "/terms" },
@@ -45,6 +46,7 @@ export function Footer() {
       <div className="relative space-y-1 px-5 pb-8 text-center text-[12px] text-muted">
         <p>© 2026 Bugdr. All rights reserved.</p>
         <OperatorLine className="text-[12px] text-muted2" />
+        <p className="mx-auto max-w-[640px] pt-2 text-[12px] text-muted2">{COMPANY_DISCLAIMER}</p>
       </div>
     </footer>
   );

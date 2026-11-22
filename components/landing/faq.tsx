@@ -31,15 +31,23 @@ const faqs = [
   },
   {
     q: "What does Pro include?",
-    a: "1M AI tokens a day with Claude Haiku (about 25 solves), career paths, AI feedback after every solve and rank up emails. €19.99 a month, or €219 a year (€18.25/month).",
+    a: "1M AI tokens a day with Claude Haiku (about 25 solves), all company problems, AI feedback after every solve and rank up emails. €19.99 a month, or €219 a year (€18.25/month).",
   },
   {
     q: "Do I need an account to start?",
     a: "No. Answer a short onboarding, then fix a guided first bug. Create the account afterwards to keep the points. Sign in with Google or email.",
   },
   {
-    q: "Will a path get me a job?",
-    a: "A path gives you relevant practice and benchmarks. It cannot promise employment. Hiring decisions belong to employers.",
+    q: "What are company problems?",
+    a: "Real bugs from the public codebases of well-known tech companies, rebuilt as Bugdr problems. You fix them like any other problem: the real code, an incident report, your own AI tool. Each company has its own page with its tech stack and its problems, easiest first. The 3 easiest problems of every company are free for everyone; the rest need Pro or Max. New accounts get a 2-week Pro trial, no card needed. After 3 solves you get a suitability score out of 100 for that company.",
+  },
+  {
+    q: "Are they really from these companies?",
+    a: "They are built from real bugs that were fixed in the companies' public open-source repositories. Bugdr is not affiliated with or endorsed by these companies, and they don't review your solutions. Company names and logos belong to their owners.",
+  },
+  {
+    q: "Will a company track get me a job?",
+    a: "A track gives you relevant practice and a benchmark. It cannot promise an interview or a job. Hiring decisions belong to employers.",
   },
 ];
 

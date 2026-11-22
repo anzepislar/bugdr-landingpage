@@ -3,9 +3,10 @@
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { assetPath } from "@/lib/asset-path";
 import { Brandify } from "@/components/landing/wordmark";
+import { CompanyTracks } from "@/components/landing/company-tracks";
 
 // Feature sections directly under the hero. Centered sections (problems,
-// feedback, CV, career paths) alternate with two-column sections. Each section
+// company tracks, feedback, CV) alternate with two-column sections. Each section
 // gets its own faint background treatment (.fs-bg-* in globals.css).
 
 // ── Scroll reveal ──────────────────────────────────────────────────────
@@ -621,32 +622,6 @@ function CvShowcase() {
   );
 }
 
-// ── Career paths ───────────────────────────────────────────────────────
-const STAGES = ["Easy", "Medium", "Hard", "Get a job"];
-
-function CareerPaths() {
-  return (
-    <FeatureSection id="career-paths" bg="fs-bg-paths">
-      <Centered>
-        <Label dot="green">Career paths</Label>
-        <Heading>From Easy to Get a job.</Heading>
-        <Body className="max-w-[520px]">
-          Pick Full Stack, Backend or Frontend. Each stage unlocks once your recent solves are efficient enough. On Pro
-          and Max.
-        </Body>
-        <ol className="mt-12 flex flex-wrap items-center justify-center gap-2.5">
-          {STAGES.map((st, i) => (
-            <li key={st} className="flex items-center gap-2.5 text-[14px] font-semibold text-text">
-              {i > 0 && <span aria-hidden className="text-muted2">→</span>}
-              <span className="rounded-full border border-border bg-surface px-4 py-2">{st}</span>
-            </li>
-          ))}
-        </ol>
-      </Centered>
-    </FeatureSection>
-  );
-}
-
 // ── Page order ─────────────────────────────────────────────────────────
 export function FeatureSections() {
   const sections = [
@@ -704,7 +679,7 @@ export function FeatureSections() {
       </div>
     </FeatureSection>,
     <CvShowcase key="cv" />,
-    <CareerPaths key="paths" />,
+    <CompanyTracks key="companies" />,
   ];
   // Thin gradient divider between sections.
   return <>{sections.flatMap((s, i) => (i ? [<div key={`d${i}`} aria-hidden className="feature-divider" />, s] : [s]))}</>;

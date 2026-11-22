@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { assetPath } from "@/lib/asset-path";
 import { CtaButton } from "@/components/landing/cta-button";
+import { APP_URL } from "@/lib/site";
 
 // Sticky full-width top nav. "home": always transparent; section links hide
 // on mobile. "legal": logo and
@@ -83,7 +84,7 @@ export function Nav({ variant = "home" }: { variant?: "home" | "legal" }) {
                 ].join(" ")}
               >
                 <div className="min-w-0 pl-6">
-                  <CtaButton hidden={!pastHero} label="Login" variant="b" small />
+                  <CtaButton hidden={!pastHero} label="Login" variant="b" small href={`${APP_URL}/login?ref=landing`} />
                 </div>
               </div>
             </nav>

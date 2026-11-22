@@ -15,7 +15,7 @@ Each problem contains:
 - A title and description explaining the bug and its real-world context
 - A self-contained codebase (files the engineer can run locally)
 - Hidden automated checks that validate the fix
-- Metadata: difficulty, category, career path, points, source PR link
+- Metadata: difficulty, category, points, source PR link
 
 ## Difficulty levels
 
@@ -29,10 +29,16 @@ Each problem contains:
 JavaScript, TypeScript, Node.js, Python, Ruby, Go, Rust, PHP, Java,
 Frontend, Backend, Full Stack, Mobile, DevOps/Infra, and more.
 
-## Career paths
+## Company problems
 
-Full Stack, Backend and Frontend: Easy → Medium → Hard → Get a job.
-Each stage unlocks once your recent solves are efficient enough (Pro and Max).
+Real bugs fixed in the public open-source repositories of well-known tech
+companies, rebuilt as Bugdr problems and solved like any other problem. Each
+company has a page with its tech stack and its problems, easiest first. The 3
+easiest problems of every company are free; the rest need Pro or Max (new
+accounts get a 2-week Pro trial, no card). After 3 solves of a company's
+problems, a user gets a suitability score out of 100 for that company.
+Company names and logos belong to their owners. Bugdr is not affiliated with
+or endorsed by these companies.
 
 ## Why Bugdr vs LeetCode
 

@@ -11,7 +11,10 @@
 - Problems are sourced from real GitHub pull requests (merged bug fixes)
 - Engineers read a buggy codebase, reproduce the bug, and submit a fix
 - Difficulty levels: Easy, Medium, Hard, and "Get a Job" (staff-level)
-- Career paths: Full Stack, Backend, Frontend
+- Company problems: real bugs fixed in the public open-source repositories of
+  well-known tech companies, rebuilt as problems. The 3 easiest per company are
+  free; the rest need Pro or Max. Bugdr is not affiliated with or endorsed by
+  these companies.
 - Points and rankings based on bug difficulty
 
 ## Who it is for

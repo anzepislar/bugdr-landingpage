@@ -19,7 +19,7 @@ const jsonLd = {
       name: "Bugdr",
       url: SITE_URL,
       description:
-        "A coding practice platform where software engineers debug real production bugs instead of toy algorithm puzzles. Features career paths, AI-powered feedback, and real-world scenarios.",
+        "A coding practice platform where software engineers debug real production bugs instead of toy algorithm puzzles. Features company tracks built from real bugs fixed in well-known companies' public open-source repositories, AI-powered feedback, and real-world scenarios.",
       applicationCategory: "DeveloperApplication",
       operatingSystem: "Web",
       offers: [

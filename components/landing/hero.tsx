@@ -56,7 +56,8 @@ export function Hero() {
             <p className="mt-10 max-w-[52ch] text-[19px] leading-relaxed text-text/75 md:text-[22px]">
               Debug real code. With real AI. Prove you&apos;re the best at it. Fix
               real bugs from real open-source repositories, and Bugdr scores how
-              well you use AI to do it.
+              well you use AI to do it. Practice on the bugs the companies you want
+              to work at actually had.
             </p>
             <CtaButton className="mt-12" variant="b" />
 
