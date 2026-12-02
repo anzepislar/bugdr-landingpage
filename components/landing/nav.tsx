@@ -14,7 +14,7 @@ import { APP_URL } from "@/lib/site";
 const links = [
   { href: "#how-it-works", label: "How it works" },
   { href: "#pricing", label: "Pricing" },
-  { href: assetPath("/b2b/"), label: "Companies" },
+  { href: assetPath("/"), label: "Companies" },
 ];
 
 function Logo({ href }: { href: string }) {

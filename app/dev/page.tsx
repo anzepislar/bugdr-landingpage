@@ -6,6 +6,9 @@ import { Faq } from "@/components/landing/faq";
 import { Footer } from "@/components/landing/footer";
 import { SITE_URL } from "@/lib/site";
 import { JourneyLines } from "@/components/landing/journey-lines";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = { alternates: { canonical: "/dev/" } };
 
 // Structured data. No aggregateRating until there are real reviews, and
 // no SearchAction: /problems doesn't exist on this site yet.

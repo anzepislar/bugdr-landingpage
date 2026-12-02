@@ -12,8 +12,8 @@ const OG = { url: `${SITE_URL}/b2b/og.png`, width: 1200, height: 630, alt: "Bugd
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  alternates: { canonical: "/b2b/" },
-  openGraph: { type: "website", url: `${SITE_URL}/b2b/`, siteName: "Bugdr", title: TITLE, description: DESCRIPTION, images: [OG] },
+  alternates: { canonical: "/" },
+  openGraph: { type: "website", url: `${SITE_URL}/`, siteName: "Bugdr", title: TITLE, description: DESCRIPTION, images: [OG] },
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: [OG.url] },
 };
 
@@ -69,22 +69,21 @@ function Intro() {
     <section className="relative flex min-h-svh flex-col items-center justify-center overflow-hidden px-4 pb-16 pt-28 text-center">
       <Circuit />
       <div className="t-intro relative">
-        <Lockup className="mx-auto h-12 w-auto md:h-14" />
-        <p className="mt-4 font-mono text-xs uppercase tracking-[0.4em] text-action sm:text-sm">For teams</p>
-        <h1 className="mx-auto mt-6 max-w-3xl text-[2.5rem] font-semibold leading-[1.05] tracking-[-0.035em] text-text sm:text-6xl md:text-7xl">
-          Here&apos;s what working with <span className="text-action">Bug.dr</span> looks like.
+        <h1 className="mx-automax-w-3xl text-[2.5rem] font-semibold leading-[1.05] tracking-[-0.035em] text-text sm:text-6xl md:text-7xl">
+          <span className="text-action">Interviews</span> that decide clearly
         </h1>
         <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-          Candidates fix a real bug from your codebase with a built-in AI assistant. You watch every prompt, edit and test run, live or on
-          replay, with scores you can compare.
+          Test your engineers where they need to be tested and get the feedback you need.
         </p>
         <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <DemoButton className="w-full sm:w-auto" />
-          <a
-            href="#get-started"
-            className="inline-flex w-full items-center justify-center gap-2 rounded-btn border border-white/[0.12] px-5 py-3 text-sm font-semibold text-text transition-colors hover:border-action/60 sm:w-auto"
-          >
-            See how it works ↓
+          <a href={assetPath("/dev/")} className="cta-b cta-b--ghost w-full justify-center sm:w-auto">
+            For developers
+            <span aria-hidden className="cta-b__icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.75} strokeLinecap="round" strokeLinejoin="round">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </span>
           </a>
         </div>
         <p className="t-dim mt-10 font-mono text-xs">Product views use a fictional demo company. All names are made up.</p>
@@ -150,7 +149,7 @@ function Outro() {
         <Lockup className="mx-auto h-12 w-auto md:h-14" />
         <h2 className="mt-8 text-3xl font-semibold tracking-[-0.03em] text-text md:text-5xl">Run your next interview on Bugdr.</h2>
         <DemoButton className="mt-8" />
-        <p className="mt-4 font-mono text-sm text-muted">bugdr.app/b2b</p>
+        <p className="mt-4 font-mono text-sm text-muted">bugdr.app</p>
       </div>
     </section>
   );

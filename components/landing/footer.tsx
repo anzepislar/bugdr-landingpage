@@ -8,7 +8,7 @@ import { COMPANY_DISCLAIMER } from "@/components/landing/company-tracks";
 
 // Internal paths use next/link (keeps basePath); app links are plain <a>.
 const links = [
-  { label: "How it works", href: "/#how-it-works" },
+  { label: "How it works", href: "/dev/#how-it-works" },
   { label: "Pricing", href: `${APP_URL}/pricing?ref=landing` },
   { label: "Login", href: `${APP_URL}/login?ref=landing` },
   { label: "Affiliates", href: "/affiliates" }, // ponytail: placeholder, page doesn't exist yet

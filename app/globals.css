@@ -394,6 +394,11 @@ code {
 .cta-b:hover .cta-b__icon { transform: translateX(4px); }
 .cta-b:active { transform: translateY(1px); background: var(--cta-press); }
 .cta-b:focus-visible { outline: 2px solid var(--cta); outline-offset: 3px; }
+/* Outlined twin of the hero CTA; hover gives it the full solid style. */
+.cta-b--ghost { background: transparent; color: var(--cta); box-shadow: inset 0 0 0 1.5px var(--cta); transition: background .2s, box-shadow .2s, transform .15s, color .2s; }
+.cta-b--ghost .cta-b__icon { background: var(--cta); color: var(--canvas); }
+.cta-b--ghost:hover { color: var(--canvas); }
+.cta-b--ghost:hover .cta-b__icon { background: var(--canvas); color: var(--cta); }
 /* Nav: same button, smaller. */
 .cta-b--sm { gap: 10px; padding: 6px 6px 6px 14px; border-radius: 10px; font-size: 14px; white-space: nowrap; }
 .cta-b--sm .cta-b__icon { width: 24px; height: 24px; border-radius: 7px; }

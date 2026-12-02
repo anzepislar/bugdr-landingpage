@@ -15,12 +15,12 @@ if (!src) throw new Error("usage: node scripts/b2b-assets.mjs <bugdr-b2b-rec dir
 const out = new URL("../public/b2b/", import.meta.url).pathname;
 mkdirSync(out, { recursive: true });
 
-// Shot list + crop rects (x, y, w, h in source px) live in app/b2b/shots.json,
+// Shot list + crop rects (x, y, w, h in source px) live in app/(companies)/shots.json,
 // which the page also reads for image dimensions.
 //   { m: rect }    full view + a phone crop (<name>-m.webp)
 //   { crop: rect } crop only (<name>.webp), used at every width
 //   { src }        source PNG name when it differs from the key
-const shots = JSON.parse(readFileSync(new URL("../app/b2b/shots.json", import.meta.url)));
+const shots = JSON.parse(readFileSync(new URL("../app/(companies)/shots.json", import.meta.url)));
 const cut = (file, [left, top, width, height], to) =>
   sharp(file).extract({ left, top, width, height }).resize({ width: Math.min(width, 1200) })
     .webp({ quality: 84 }).toFile(to);

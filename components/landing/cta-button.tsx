@@ -21,6 +21,7 @@ export function CtaButton({
   label = "Start now",
   variant,
   small = false,
+  ghost = false,
   href = `${APP_URL}/onboarding?ref=landing`,
 }: {
   className?: string;
@@ -29,6 +30,8 @@ export function CtaButton({
   // a: pill with amber arrow (pricing). b: solid amber (hero). Unset: nav "Login" style.
   variant?: "a" | "b";
   small?: boolean;
+  // Outlined until hover, then the full variant style (hero "For companies").
+  ghost?: boolean;
   href?: string;
 }) {
   const wrapRef = useRef<HTMLSpanElement>(null);
@@ -104,7 +107,7 @@ export function CtaButton({
         href={href}
         aria-hidden={hidden || undefined}
         tabIndex={hidden ? -1 : undefined}
-        className={variant ? `cta-${variant}${small ? ` cta-${variant}--sm` : ""}` : "btn-cta w-full justify-between"}
+        className={variant ? `cta-${variant}${small ? ` cta-${variant}--sm` : ""}${ghost ? ` cta-${variant}--ghost` : ""}` : "btn-cta w-full justify-between"}
       >
         {label}
         {variant ? (

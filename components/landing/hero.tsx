@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import { CtaButton } from "@/components/landing/cta-button";
 import { Sky } from "@/components/landing/sky";
+import { assetPath } from "@/lib/asset-path";
 
 // Hero stays stuck and fades out while the next section rises over it from
 // the first pixel of scroll (that section is pulled up by one viewport and has
@@ -59,7 +60,10 @@ export function Hero() {
               well you use AI to do it. Practice on the bugs the companies you want
               to work at actually had.
             </p>
-            <CtaButton className="mt-12" variant="b" />
+            <div className="mt-12 flex flex-wrap gap-3">
+              <CtaButton variant="b" />
+              <CtaButton variant="b" ghost label="For companies" href={assetPath("/")} />
+            </div>
 
           </div>
 
